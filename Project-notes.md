@@ -2,6 +2,7 @@
 I moved the repo to GitHub for the purpose of working faster. 
 
 Pros:
+
 1. We can host the site from GitHub. No need for our HostGator set up to create a sub-domain.
 1. Since bamboo can build with Gulp yet, we don't need bamboo
 1. I want a simple and fast deployment process. Merging into master will do this. Instant results.
