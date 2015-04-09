@@ -1,4 +1,4 @@
-# Dev notes : Commerce Bank
+# Dev notes : Commerce Trust
 - This is a static site built using Jade, LibSass, Gulp and Node
 
 
