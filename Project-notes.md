@@ -16,6 +16,7 @@ I'm advocating for using BugHerd for managing change request to the site. This w
 
 ### Del
 Possibly include a Del task to clean root for production build.
+- [gulp/docs/recipes/delete-files-folder.md](https://github.com/gulpjs/gulp/blob/master/docs/recipes/delete-files-folder.md)
 
 ### Prod
 Possibly have a production build that kicks out all the necessary files to a Dist folder for easy distribution to the client. 
